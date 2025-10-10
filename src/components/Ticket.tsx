@@ -4,6 +4,7 @@ import Image from 'next/image'
 import blazersCourt from '@/app/images/blazers-court.jpg'
 import blazersLogo from '@/app/images/blazers-logo.jpg'
 import tapToPay from '../../public/tap-to-pay.jpg'
+import notch from '../../public/notch.jpg'
 
 interface TicketProps {
   time: string
@@ -40,6 +41,11 @@ export default function Ticket({
 }: TicketProps) {
   return (
     <div className="relative w-full max-w-md flex-shrink-0 border border-[#6c6c6c]">
+      
+      {/* Notch at top center */}
+      <div className="absolute -top-2 left-1/2 transform -translate-x-1/2 z-10">
+        <Image src={notch} alt="Notch" className="w-12 h-7 object-contain" />
+      </div>
       
       <div className="p-4 pt-2">
         <div className="flex justify-between mb-6">
