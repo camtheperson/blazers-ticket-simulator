@@ -6,11 +6,14 @@ import { MoreHorizontal, } from 'lucide-react'
 import blazersCourt from '@/app/images/blazers-court.jpg';
 import blazersLogo from '@/app/images/blazers-logo.jpg'
 import Image from 'next/image';
+import { useSchedule } from '@/hooks/useSchedule';
+import HoldNearReader from '@/components/ApplePayAnimation';
 
 export default function Component() {
-  const [time, setTime] = useState('7:00 PM')
-  const [date, setDate] = useState('Oct 23, 2024')
-  const [team, setTeam] = useState('Golden State Warriors')
+  const { time: defaultTime, date: defaultDate, team: defaultTeam } = useSchedule();
+  const [time, setTime] = useState(defaultTime)
+  const [date, setDate] = useState(defaultDate)
+  const [team, setTeam] = useState(defaultTeam)
   const [section, setSection] = useState('317')
   const [row, setRow] = useState('J')
   const [seat, setSeat] = useState('7')
@@ -107,14 +110,9 @@ export default function Component() {
     </div>
 
 
-      {/* Bottom Bar */}
-      <div className="flex flex-col items-center p-4 space-y-2">
-        <div className="w-12 h-12 rounded-full bg-blue-500 flex items-center justify-center">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M20 10V14H11L14.5 17.5L12.08 19.92L4.16 12L12.08 4.08L14.5 6.5L11 10H20Z" fill="white"/>
-          </svg>
-        </div>
-        <div className="text-gray-400 text-sm">Hold Near Reader</div>
+      {/* Bottom Bar - Hold Near Reader */}
+      <div className="flex flex-col items-center p-4 space-y-3">
+        <HoldNearReader size={200} />
       </div>
     </div>
   )

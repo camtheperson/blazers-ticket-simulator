@@ -1,0 +1,1321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:adamgibbons/ics
+METHOD:PUBLISH
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:nba@16106127571522500015
+SUMMARY:Portland Trail Blazers @ Golden State Warriors
+DTSTAMP:20251007T001404Z
+DTSTART:20250712T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- ESPN2\n- NBCSBA+\n- KUNP (Tape Delayed
+	)\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/15225000
+	15\n
+URL:https://www.nba.com/blazers
+LOCATION:Thomas & Mack Center - Las Vegas\, NV
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127571522500023
+SUMMARY:Memphis Grizzlies @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20250713T023000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- ESPN2\n- FanDuel Sports Networ
+	k - Southeast - Memphis\n\nWatch this game on NBA.com: https://www.nba.com
+	/blazers/game/1522500023\n
+URL:https://www.nba.com/blazers
+LOCATION:Thomas & Mack Center - Las Vegas\, NV
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127571522500044
+SUMMARY:Portland Trail Blazers @ New Orleans Pelicans
+DTSTAMP:20251007T001404Z
+DTSTART:20250716T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- ESPN\n- GCSEN\n- Pelicans+\n\n
+	Watch this game on NBA.com: https://www.nba.com/blazers/game/1522500044\n
+URL:https://www.nba.com/blazers
+LOCATION:Pavilion - Las Vegas\, NV
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127571522500057
+SUMMARY:Houston Rockets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20250718T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- NBA TV\n- Space City Home Netw
+	ork\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/152250
+	0057\n
+URL:https://www.nba.com/blazers
+LOCATION:Pavilion - Las Vegas\, NV
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127571522500073
+SUMMARY:Portland Trail Blazers @ Phoenix Suns
+DTSTAMP:20251007T001404Z
+DTSTART:20250720T013000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- NBA TV\n\nWatch this game on N
+	BA.com: https://www.nba.com/blazers/game/1522500073\n
+URL:https://www.nba.com/blazers
+LOCATION:Pavilion - Las Vegas\, NV
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570012500015
+SUMMARY:Portland Trail Blazers @ Golden State Warriors
+DTSTAMP:20251007T001404Z
+DTSTART:20251009T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- NBA TV\n- NBCSBA\n\nWatch this
+	 game on NBA.com: https://www.nba.com/blazers/game/0012500015\n
+URL:https://www.nba.com/blazers
+LOCATION:Chase Center - San Francisco\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570012500017
+SUMMARY:Sacramento Kings @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251011T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- Kings.com/live\n\nWatch this game on N
+	BA.com: https://www.nba.com/blazers/game/0012500017\n\nGet Tickets: https:
+	//www.ticketmaster.com/event/0F0062E298D31B39?brand=trailblazers&artistid=
+	806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_PR1&utm_source=NBA.com&utm_medium=cl
+	ient&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_PR1\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570012500021
+SUMMARY:Golden State Warriors @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251015T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0012500021\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F0062E298CF1B2D?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_PR2&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_PR2\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570012500025
+SUMMARY:Portland Trail Blazers @ Utah Jazz
+DTSTAMP:20251007T001404Z
+DTSTART:20251017T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KJZZ\n- Jazz+\n\nWatch this game on NB
+	A.com: https://www.nba.com/blazers/game/0012500025\n
+URL:https://www.nba.com/blazers
+LOCATION:Delta Center - Salt Lake City\, UT
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500089
+SUMMARY:Minnesota Timberwolves @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251023T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - North
+	\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/002250008
+	9\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8B93E37?bran
+	d=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM1&utm_sour
+	ce=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_P
+	G_GM1\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500097
+SUMMARY:Golden State Warriors @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251025T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500097\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8BD3E40?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM2&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM2\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500112
+SUMMARY:Portland Trail Blazers @ LA Clippers
+DTSTAMP:20251007T001404Z
+DTSTART:20251027T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500112\n
+URL:https://www.nba.com/blazers
+LOCATION:Intuit Dome - Inglewood\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500122
+SUMMARY:Portland Trail Blazers @ Los Angeles Lakers
+DTSTAMP:20251007T001404Z
+DTSTART:20251028T023000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Spectrum SportsNet\n- Spectrum
+	 SportsNet+\n\nWatch this game on NBA.com: https://www.nba.com/blazers/gam
+	e/0022500122\n
+URL:https://www.nba.com/blazers
+LOCATION:Crypto.com Arena - Los Angeles\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500135
+SUMMARY:Portland Trail Blazers @ Utah Jazz
+DTSTAMP:20251007T001404Z
+DTSTART:20251030T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500135\n
+URL:https://www.nba.com/blazers
+LOCATION:Delta Center - Salt Lake City\, UT
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500026
+SUMMARY:Denver Nuggets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251101T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500026\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8C03E45?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM3&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM3\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500163
+SUMMARY:Los Angeles Lakers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251104T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Spectrum SportsNet\n- Spectrum
+	 SportsNet+\n\nWatch this game on NBA.com: https://www.nba.com/blazers/gam
+	e/0022500163\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8
+	C43E4E?brand=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_G
+	M4&utm_source=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_cont
+	ent=SCHED_PG_GM4\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500180
+SUMMARY:Oklahoma City Thunder @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251106T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500180\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8C73E7E?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM5&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM5\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500187
+SUMMARY:Portland Trail Blazers @ Miami Heat
+DTSTAMP:20251007T001404Z
+DTSTART:20251109T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Sun\n
+	\nListen to This Game:\n- WQAM 560 / S: WAQI 710\n\nWatch this game on NBA
+	.com: https://www.nba.com/blazers/game/0022500187\n
+URL:https://www.nba.com/blazers
+LOCATION:Kaseya Center - Miami\, FL
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500200
+SUMMARY:Portland Trail Blazers @ Orlando Magic
+DTSTAMP:20251007T001404Z
+DTSTART:20251111T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Flori
+	da\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500
+	200\n
+URL:https://www.nba.com/blazers
+LOCATION:Kia Center - Orlando\, FL
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500219
+SUMMARY:Portland Trail Blazers @ New Orleans Pelicans
+DTSTAMP:20251007T001404Z
+DTSTART:20251113T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- GCSEN\n- Pelicans+\n\nWatch th
+	is game on NBA.com: https://www.nba.com/blazers/game/0022500219\n
+URL:https://www.nba.com/blazers
+LOCATION:Smoothie King Center - New Orleans\, LA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500042
+SUMMARY:Portland Trail Blazers @ Houston Rockets
+DTSTAMP:20251007T001404Z
+DTSTART:20251115T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Space City Home Network\n\nWat
+	ch this game on NBA.com: https://www.nba.com/blazers/game/0022500042\n
+URL:https://www.nba.com/blazers
+LOCATION:Toyota Center - Houston\, TX
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500238
+SUMMARY:Portland Trail Blazers @ Dallas Mavericks
+DTSTAMP:20251007T001404Z
+DTSTART:20251117T003000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- KFAA\n- MavsTV\n\nWatch this g
+	ame on NBA.com: https://www.nba.com/blazers/game/0022500238\n
+URL:https://www.nba.com/blazers
+LOCATION:American Airlines Center - Dallas\, TX
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500254
+SUMMARY:Phoenix Suns @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251119T040000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- NBC\n- Peacock\n\nWatch this game on NBA.com: https://
+	www.nba.com/blazers/game/0022500254\n\nGet Tickets: https://www.ticketmast
+	er.com/event/0F006305C8CA3E84?brand=trailblazers&artistid=806009&wt.mc_id=
+	NBA_TEAM_POR_SCHED_PG_GM6&utm_source=NBA.com&utm_medium=client&utm_campaig
+	n=NBA_TEAM_POR&utm_content=SCHED_PG_GM6\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500263
+SUMMARY:Chicago Bulls @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251120T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Chicago Sports Network\n\nWatc
+	h this game on NBA.com: https://www.nba.com/blazers/game/0022500263\n\nGet
+	 Tickets: https://www.ticketmaster.com/event/0F006305C8CD3E91?brand=trailb
+	lazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM7&utm_source=NBA.c
+	om&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM7\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500056
+SUMMARY:Portland Trail Blazers @ Golden State Warriors
+DTSTAMP:20251007T001404Z
+DTSTART:20251122T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500056\n
+URL:https://www.nba.com/blazers
+LOCATION:Chase Center - San Francisco\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500280
+SUMMARY:Portland Trail Blazers @ Oklahoma City Thunder
+DTSTAMP:20251007T001404Z
+DTSTART:20251124T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500280\n
+URL:https://www.nba.com/blazers
+LOCATION:Paycom Center - Oklahoma City\, OK
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500288
+SUMMARY:Portland Trail Blazers @ Milwaukee Bucks
+DTSTAMP:20251007T001404Z
+DTSTART:20251125T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500288\n
+URL:https://www.nba.com/blazers
+LOCATION:Fiserv Forum - Milwaukee\, WI
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500067
+SUMMARY:San Antonio Spurs @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251127T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500067\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8D03E9E?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM8&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM8\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500305
+SUMMARY:Oklahoma City Thunder @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251130T230000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500305\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8D33EBD?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM9&utm_source=NBA.com&utm_medium=client&utm_c
+	ampaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM9\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500319
+SUMMARY:Portland Trail Blazers @ Toronto Raptors
+DTSTAMP:20251007T001404Z
+DTSTART:20251203T003000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500319\n
+URL:https://www.nba.com/blazers
+LOCATION:Scotiabank Arena - Toronto\, ON
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500324
+SUMMARY:Portland Trail Blazers @ Cleveland Cavaliers
+DTSTAMP:20251007T001404Z
+DTSTART:20251204T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Ohio\
+	n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500324
+	\n
+URL:https://www.nba.com/blazers
+LOCATION:Rocket Arena - Cleveland\, OH
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500342
+SUMMARY:Portland Trail Blazers @ Detroit Pistons
+DTSTAMP:20251007T001404Z
+DTSTART:20251206T003000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Detro
+	it\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500
+	342\n
+URL:https://www.nba.com/blazers
+LOCATION:Little Caesars Arena - Detroit\, MI
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500360
+SUMMARY:Portland Trail Blazers @ Memphis Grizzlies
+DTSTAMP:20251007T001404Z
+DTSTART:20251207T230000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500360\n
+URL:https://www.nba.com/blazers
+LOCATION:FedExForum - Memphis\, TN
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500380
+SUMMARY:Sacramento Kings @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251219T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500380\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8D93EFC?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM11&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM11\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500394
+SUMMARY:Portland Trail Blazers @ Sacramento Kings
+DTSTAMP:20251007T001404Z
+DTSTART:20251221T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500394\n
+URL:https://www.nba.com/blazers
+LOCATION:Golden 1 Center - Sacramento\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500408
+SUMMARY:Detroit Pistons @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251223T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Detro
+	it\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500
+	408\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8DB3F2C?br
+	and=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM12&utm_s
+	ource=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHE
+	D_PG_GM12\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500420
+SUMMARY:Orlando Magic @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251224T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Flori
+	da\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500
+	420\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8DE3F2E?br
+	and=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM13&utm_s
+	ource=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHE
+	D_PG_GM13\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500431
+SUMMARY:LA Clippers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251227T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- Prime Video\n\nWatch this game on NBA.com: https://www
+	.nba.com/blazers/game/0022500431\n\nGet Tickets: https://www.ticketmaster.
+	com/event/0F006305C8E13F30?brand=trailblazers&artistid=806009&wt.mc_id=NBA
+	_TEAM_POR_SCHED_PG_GM14&utm_source=NBA.com&utm_medium=client&utm_campaign=
+	NBA_TEAM_POR&utm_content=SCHED_PG_GM14\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500444
+SUMMARY:Boston Celtics @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251228T230000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nListen to This Game:\n- WROR (
+	105.7 FM)\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/
+	0022500444\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8E4
+	3F38?brand=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM1
+	5&utm_source=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_conte
+	nt=SCHED_PG_GM15\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500457
+SUMMARY:Dallas Mavericks @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20251230T040000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- NBC\n- Peacock\n- KFAA\n- MavsTV\n\nWatch this game on
+	 NBA.com: https://www.nba.com/blazers/game/0022500457\n\nGet Tickets: http
+	s://www.ticketmaster.com/event/0F006305C8E73F3D?brand=trailblazers&artisti
+	d=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM16&utm_source=NBA.com&utm_medium
+	=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM16\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500470
+SUMMARY:Portland Trail Blazers @ Oklahoma City Thunder
+DTSTAMP:20251007T001404Z
+DTSTART:20260101T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500470\n
+URL:https://www.nba.com/blazers
+LOCATION:Paycom Center - Oklahoma City\, OK
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500482
+SUMMARY:Portland Trail Blazers @ New Orleans Pelicans
+DTSTAMP:20251007T001404Z
+DTSTART:20260103T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- GCSEN\n- Pelicans+\n\nWatch th
+	is game on NBA.com: https://www.nba.com/blazers/game/0022500482\n
+URL:https://www.nba.com/blazers
+LOCATION:Smoothie King Center - New Orleans\, LA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500490
+SUMMARY:Portland Trail Blazers @ San Antonio Spurs
+DTSTAMP:20251007T001404Z
+DTSTART:20260104T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500490\n
+URL:https://www.nba.com/blazers
+LOCATION:Frost Bank Center - San Antonio\, TX
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500509
+SUMMARY:Utah Jazz @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260106T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500509\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8EA3F41?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM17&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM17\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500527
+SUMMARY:Houston Rockets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260108T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Space City Home Network\n\nWat
+	ch this game on NBA.com: https://www.nba.com/blazers/game/0022500527\n\nGe
+	t Tickets: https://www.ticketmaster.com/event/0F006305C8ED3F4D?brand=trail
+	blazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM18&utm_source=NBA
+	.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM18
+	\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500540
+SUMMARY:Houston Rockets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260110T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Space City Home Network\n\nWat
+	ch this game on NBA.com: https://www.nba.com/blazers/game/0022500540\n\nGe
+	t Tickets: https://www.ticketmaster.com/event/0F006305C8F03F53?brand=trail
+	blazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM19&utm_source=NBA
+	.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM19
+	\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500551
+SUMMARY:New York Knicks @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260111T230000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nListen to This Game:\n- 880 ES
+	PN New York\n\nWatch this game on NBA.com: https://www.nba.com/blazers/gam
+	e/0022500551\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8
+	F33F55?brand=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_G
+	M20&utm_source=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_con
+	tent=SCHED_PG_GM20\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500570
+SUMMARY:Portland Trail Blazers @ Golden State Warriors
+DTSTAMP:20251007T001404Z
+DTSTART:20260114T040000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- NBC\n- Peacock\n\nWatch this game on NBA.com: https://
+	www.nba.com/blazers/game/0022500570\n
+URL:https://www.nba.com/blazers
+LOCATION:Chase Center - San Francisco\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500585
+SUMMARY:Atlanta Hawks @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260116T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nListen to This Game:\n- WZGC\n
+	\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500585\
+	n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8F53F57?brand=
+	trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM21&utm_sourc
+	e=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG
+	_GM21\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500601
+SUMMARY:Los Angeles Lakers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260118T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Spectrum SportsNet\n- Spectrum
+	 SportsNet+\n\nWatch this game on NBA.com: https://www.nba.com/blazers/gam
+	e/0022500601\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C8
+	F83F5B?brand=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_G
+	M22&utm_source=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_con
+	tent=SCHED_PG_GM22\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500606
+SUMMARY:Portland Trail Blazers @ Sacramento Kings
+DTSTAMP:20251007T001404Z
+DTSTART:20260119T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500606\n
+URL:https://www.nba.com/blazers
+LOCATION:Golden 1 Center - Sacramento\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500634
+SUMMARY:Miami Heat @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260123T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Sun\n
+	\nListen to This Game:\n- WQAM 560 / S: WAQI 710\n\nWatch this game on NBA
+	.com: https://www.nba.com/blazers/game/0022500634\n\nGet Tickets: https://
+	www.ticketmaster.com/event/0F006305C8FB3F68?brand=trailblazers&artistid=80
+	6009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM23&utm_source=NBA.com&utm_medium=cli
+	ent&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM23\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500642
+SUMMARY:Toronto Raptors @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260124T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500642\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C8FE3F6A?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM24&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM24\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500660
+SUMMARY:Portland Trail Blazers @ Boston Celtics
+DTSTAMP:20251007T001404Z
+DTSTART:20260127T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- Peacock\n\nListen to This Game:\n- WROR (105.7 FM)\n\n
+	Watch this game on NBA.com: https://www.nba.com/blazers/game/0022500660\n
+URL:https://www.nba.com/blazers
+LOCATION:TD Garden - Boston\, MA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500664
+SUMMARY:Portland Trail Blazers @ Washington Wizards
+DTSTAMP:20251007T001404Z
+DTSTART:20260128T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Monumental Sports Network\n\nW
+	atch this game on NBA.com: https://www.nba.com/blazers/game/0022500664\n
+URL:https://www.nba.com/blazers
+LOCATION:Capital One Arena - Washington\, DC
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500690
+SUMMARY:Portland Trail Blazers @ New York Knicks
+DTSTAMP:20251007T001404Z
+DTSTART:20260131T003000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nListen to This Game:\n- 880 ES
+	PN New York\n\nWatch this game on NBA.com: https://www.nba.com/blazers/gam
+	e/0022500690\n
+URL:https://www.nba.com/blazers
+LOCATION:Madison Square Garden - New York\, NY
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500710
+SUMMARY:Cleveland Cavaliers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260202T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - Ohio\
+	n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500710
+	\n\nGet Tickets: https://www.ticketmaster.com/event/0F006305C9013F6C?brand
+	=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM25&utm_sour
+	ce=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_P
+	G_GM25\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500725
+SUMMARY:Phoenix Suns @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260204T040000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- NBC\n- Peacock\n\nWatch this g
+	ame on NBA.com: https://www.nba.com/blazers/game/0022500725\n\nGet Tickets
+	: https://www.ticketmaster.com/event/0F006305C9043F71?brand=trailblazers&a
+	rtistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM26&utm_source=NBA.com&utm_
+	medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM26\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500745
+SUMMARY:Memphis Grizzlies @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260207T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500745\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C9073F79?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM27&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM27\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500755
+SUMMARY:Memphis Grizzlies @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260208T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500755\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C90A3F7B?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM28&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM28\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500770
+SUMMARY:Philadelphia 76ers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260210T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500770\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C90C3F7D?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM29&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM29\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500783
+SUMMARY:Portland Trail Blazers @ Minnesota Timberwolves
+DTSTAMP:20251007T001404Z
+DTSTART:20260212T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - North
+	\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/002250078
+	3\n
+URL:https://www.nba.com/blazers
+LOCATION:Target Center - Minneapolis\, MN
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500790
+SUMMARY:Portland Trail Blazers @ Utah Jazz
+DTSTAMP:20251007T001404Z
+DTSTART:20260213T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500790\n
+URL:https://www.nba.com/blazers
+LOCATION:Delta Center - Salt Lake City\, UT
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500810
+SUMMARY:Denver Nuggets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260221T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500810\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C90F3F8A?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM30&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM30\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500826
+SUMMARY:Portland Trail Blazers @ Phoenix Suns
+DTSTAMP:20251007T001404Z
+DTSTART:20260223T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500826\n
+URL:https://www.nba.com/blazers
+LOCATION:Mortgage Matchup Center - Phoenix\, AZ
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500841
+SUMMARY:Minnesota Timberwolves @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260225T040000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- NBC\n- Peacock\n- FanDuel Sports Network - North\n\nWa
+	tch this game on NBA.com: https://www.nba.com/blazers/game/0022500841\n\nG
+	et Tickets: https://www.ticketmaster.com/event/0F006305C9143F8D?brand=trai
+	lblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM31&utm_source=NB
+	A.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM3
+	1\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500853
+SUMMARY:Portland Trail Blazers @ Chicago Bulls
+DTSTAMP:20251007T001404Z
+DTSTART:20260227T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Chicago Sports Network Plus\n\
+	nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500853\n
+URL:https://www.nba.com/blazers
+LOCATION:United Center - Chicago\, IL
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500863
+SUMMARY:Portland Trail Blazers @ Charlotte Hornets
+DTSTAMP:20251007T001404Z
+DTSTART:20260228T180000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - South
+	east - Charlotte\n\nWatch this game on NBA.com: https://www.nba.com/blazer
+	s/game/0022500863\n
+URL:https://www.nba.com/blazers
+LOCATION:Spectrum Center - Charlotte\, NC
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500873
+SUMMARY:Portland Trail Blazers @ Atlanta Hawks
+DTSTAMP:20251007T001404Z
+DTSTART:20260301T230000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nListen to This Game:\n- WZGC\n
+	\nWatch this game on NBA.com: https://www.nba.com/blazers/game/0022500873\
+	n
+URL:https://www.nba.com/blazers
+LOCATION:State Farm Arena - Atlanta\, GA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500896
+SUMMARY:Portland Trail Blazers @ Memphis Grizzlies
+DTSTAMP:20251007T001404Z
+DTSTART:20260305T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500896\n
+URL:https://www.nba.com/blazers
+LOCATION:FedExForum - Memphis\, TN
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500910
+SUMMARY:Portland Trail Blazers @ Houston Rockets
+DTSTAMP:20251007T001404Z
+DTSTART:20260307T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Space City Home Network\n\nWat
+	ch this game on NBA.com: https://www.nba.com/blazers/game/0022500910\n
+URL:https://www.nba.com/blazers
+LOCATION:Toyota Center - Houston\, TX
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500929
+SUMMARY:Indiana Pacers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260309T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - India
+	na\n\nListen to This Game:\n- 93.5/107.5 The Fan\n\nWatch this game on NBA
+	.com: https://www.nba.com/blazers/game/0022500929\n\nGet Tickets: https://
+	www.ticketmaster.com/event/0F006305C9173F99?brand=trailblazers&artistid=80
+	6009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM32&utm_source=NBA.com&utm_medium=cli
+	ent&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM32\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500944
+SUMMARY:Charlotte Hornets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260311T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - South
+	east - Charlotte\n\nWatch this game on NBA.com: https://www.nba.com/blazer
+	s/game/0022500944\n\nGet Tickets: https://www.ticketmaster.com/event/0F006
+	305C9193F9D?brand=trailblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED
+	_PG_GM33&utm_source=NBA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&ut
+	m_content=SCHED_PG_GM33\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500967
+SUMMARY:Utah Jazz @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260314T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500967\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C91C3FA6?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM34&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM34\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500980
+SUMMARY:Portland Trail Blazers @ Philadelphia 76ers
+DTSTAMP:20251007T001404Z
+DTSTART:20260315T220000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022500980\n
+URL:https://www.nba.com/blazers
+LOCATION:Xfinity Mobile Arena - Philadelphia\, PA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022500985
+SUMMARY:Portland Trail Blazers @ Brooklyn Nets
+DTSTAMP:20251007T001404Z
+DTSTART:20260316T233000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- YES\n\nWatch this game on NBA.
+	com: https://www.nba.com/blazers/game/0022500985\n
+URL:https://www.nba.com/blazers
+LOCATION:Barclays Center - Brooklyn\, NY
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501001
+SUMMARY:Portland Trail Blazers @ Indiana Pacers
+DTSTAMP:20251007T001404Z
+DTSTART:20260318T233000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - India
+	na\n\nListen to This Game:\n- 93.5/107.5 The Fan\n\nWatch this game on NBA
+	.com: https://www.nba.com/blazers/game/0022501001\n
+URL:https://www.nba.com/blazers
+LOCATION:Gainbridge Fieldhouse - Indianapolis\, IN
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501020
+SUMMARY:Portland Trail Blazers @ Minnesota Timberwolves
+DTSTAMP:20251007T001404Z
+DTSTART:20260321T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- FanDuel Sports Network - North
+	\n\nWatch this game on NBA.com: https://www.nba.com/blazers/game/002250102
+	0\n
+URL:https://www.nba.com/blazers
+LOCATION:Target Center - Minneapolis\, MN
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501032
+SUMMARY:Portland Trail Blazers @ Denver Nuggets
+DTSTAMP:20251007T001404Z
+DTSTART:20260322T210000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501032\n
+URL:https://www.nba.com/blazers
+LOCATION:Ball Arena - Denver\, CO
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501045
+SUMMARY:Brooklyn Nets @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260324T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- YES\n\nWatch this game on NBA.
+	com: https://www.nba.com/blazers/game/0022501045\n\nGet Tickets: https://w
+	ww.ticketmaster.com/event/0F006305C91F3FAA?brand=trailblazers&artistid=806
+	009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM35&utm_source=NBA.com&utm_medium=clie
+	nt&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM35\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501061
+SUMMARY:Milwaukee Bucks @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260326T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501061\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C9223FAE?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM36&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM36\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501074
+SUMMARY:Dallas Mavericks @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260328T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- KFAA\n- MavsTV\n\nWatch this g
+	ame on NBA.com: https://www.nba.com/blazers/game/0022501074\n\nGet Tickets
+	: https://www.ticketmaster.com/event/0F006305C9253FB6?brand=trailblazers&a
+	rtistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM37&utm_source=NBA.com&utm_
+	medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM37\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501087
+SUMMARY:Washington Wizards @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260329T220000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- Monumental Sports Network\n\nW
+	atch this game on NBA.com: https://www.nba.com/blazers/game/0022501087\n\n
+	Get Tickets: https://www.ticketmaster.com/event/0F006305C9283FE8?brand=tra
+	ilblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM38&utm_source=N
+	BA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM
+	38\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501104
+SUMMARY:Portland Trail Blazers @ LA Clippers
+DTSTAMP:20251007T001404Z
+DTSTART:20260401T030000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- NBC\n- Peacock\n\nWatch this g
+	ame on NBA.com: https://www.nba.com/blazers/game/0022501104\n
+URL:https://www.nba.com/blazers
+LOCATION:Intuit Dome - Inglewood\, CA
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501118
+SUMMARY:New Orleans Pelicans @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260403T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n- GCSEN / WVUE\n- Pelicans+\n\nW
+	atch this game on NBA.com: https://www.nba.com/blazers/game/0022501118\n\n
+	Get Tickets: https://www.ticketmaster.com/event/0F006305C92B3FF3?brand=tra
+	ilblazers&artistid=806009&wt.mc_id=NBA_TEAM_POR_SCHED_PG_GM39&utm_source=N
+	BA.com&utm_medium=client&utm_campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM
+	39\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501147
+SUMMARY:Portland Trail Blazers @ Denver Nuggets
+DTSTAMP:20251007T001404Z
+DTSTART:20260407T010000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501147\n
+URL:https://www.nba.com/blazers
+LOCATION:Ball Arena - Denver\, CO
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501161
+SUMMARY:Portland Trail Blazers @ San Antonio Spurs
+DTSTAMP:20251007T001404Z
+DTSTART:20260409T000000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501161\n
+URL:https://www.nba.com/blazers
+LOCATION:Frost Bank Center - San Antonio\, TX
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501183
+SUMMARY:LA Clippers @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260411T020000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501183\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C92F3FFE?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM40&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM40\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+BEGIN:VEVENT
+UID:nba@16106127570022501200
+SUMMARY:Sacramento Kings @ Portland Trail Blazers
+DTSTAMP:20251007T001404Z
+DTSTART:20260413T003000Z
+DESCRIPTION:Portland Trail Blazers Schedule\n===========================\n\
+	nWatch This Game\n- BlazerVision\n- KUNP\n\nWatch this game on NBA.com: ht
+	tps://www.nba.com/blazers/game/0022501200\n\nGet Tickets: https://www.tick
+	etmaster.com/event/0F006305C9324001?brand=trailblazers&artistid=806009&wt.
+	mc_id=NBA_TEAM_POR_SCHED_PG_GM41&utm_source=NBA.com&utm_medium=client&utm_
+	campaign=NBA_TEAM_POR&utm_content=SCHED_PG_GM41\n
+URL:https://www.nba.com/blazers
+LOCATION:Moda Center - Portland\, OR
+TRANSP:TRANSPARENT
+DURATION:PT3H
+END:VEVENT
+END:VCALENDAR

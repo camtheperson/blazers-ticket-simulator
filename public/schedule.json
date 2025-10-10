@@ -1,0 +1,583 @@
+[
+  {
+    "time": "7:00 PM",
+    "date": "Oct 10, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Sacramento Kings"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Oct 14, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Golden State Warriors"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Oct 16, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Utah Jazz",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Oct 22, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Minnesota Timberwolves"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Oct 24, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Golden State Warriors"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Oct 26, 2025",
+    "isHomeGame": false,
+    "homeTeam": "LA Clippers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:30 PM",
+    "date": "Oct 27, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Los Angeles Lakers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Oct 29, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Utah Jazz",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Oct 31, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Denver Nuggets"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Nov 3, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Los Angeles Lakers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Nov 5, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Oklahoma City Thunder"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Nov 8, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Miami Heat",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Nov 10, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Orlando Magic",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Nov 12, 2025",
+    "isHomeGame": false,
+    "homeTeam": "New Orleans Pelicans",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Nov 14, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Houston Rockets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:30 PM",
+    "date": "Nov 16, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Dallas Mavericks",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "8:00 PM",
+    "date": "Nov 18, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Phoenix Suns"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Nov 19, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Chicago Bulls"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Nov 21, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Golden State Warriors",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Nov 23, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Oklahoma City Thunder",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Nov 24, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Milwaukee Bucks",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Nov 26, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "San Antonio Spurs"
+  },
+  {
+    "time": "3:00 PM",
+    "date": "Nov 30, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Oklahoma City Thunder"
+  },
+  {
+    "time": "4:30 PM",
+    "date": "Dec 2, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Toronto Raptors",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Dec 3, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Cleveland Cavaliers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:30 PM",
+    "date": "Dec 5, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Detroit Pistons",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "3:00 PM",
+    "date": "Dec 7, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Memphis Grizzlies",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Dec 18, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Sacramento Kings"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Dec 20, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Sacramento Kings",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Dec 22, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Detroit Pistons"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Dec 23, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Orlando Magic"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Dec 26, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "LA Clippers"
+  },
+  {
+    "time": "3:00 PM",
+    "date": "Dec 28, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Boston Celtics"
+  },
+  {
+    "time": "8:00 PM",
+    "date": "Dec 29, 2025",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Dallas Mavericks"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Dec 31, 2025",
+    "isHomeGame": false,
+    "homeTeam": "Oklahoma City Thunder",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Jan 2, 2026",
+    "isHomeGame": false,
+    "homeTeam": "New Orleans Pelicans",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Jan 3, 2026",
+    "isHomeGame": false,
+    "homeTeam": "San Antonio Spurs",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 5, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Utah Jazz"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 7, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Houston Rockets"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 9, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Houston Rockets"
+  },
+  {
+    "time": "3:00 PM",
+    "date": "Jan 11, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "New York Knicks"
+  },
+  {
+    "time": "8:00 PM",
+    "date": "Jan 13, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Golden State Warriors",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 15, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Atlanta Hawks"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 17, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Los Angeles Lakers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Jan 18, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Sacramento Kings",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 22, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Miami Heat"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Jan 23, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Toronto Raptors"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Jan 26, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Boston Celtics",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Jan 27, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Washington Wizards",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:30 PM",
+    "date": "Jan 30, 2026",
+    "isHomeGame": false,
+    "homeTeam": "New York Knicks",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Feb 1, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Cleveland Cavaliers"
+  },
+  {
+    "time": "8:00 PM",
+    "date": "Feb 3, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Phoenix Suns"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Feb 6, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Memphis Grizzlies"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Feb 7, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Memphis Grizzlies"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Feb 9, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Philadelphia 76ers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Feb 11, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Minnesota Timberwolves",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Feb 12, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Utah Jazz",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Feb 20, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Denver Nuggets"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Feb 22, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Phoenix Suns",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "8:00 PM",
+    "date": "Feb 24, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Minnesota Timberwolves"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Feb 26, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Chicago Bulls",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "10:00 AM",
+    "date": "Feb 28, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Charlotte Hornets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "3:00 PM",
+    "date": "Mar 1, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Atlanta Hawks",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Mar 4, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Memphis Grizzlies",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Mar 6, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Houston Rockets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Mar 8, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Indiana Pacers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Mar 10, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Charlotte Hornets"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Mar 13, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Utah Jazz"
+  },
+  {
+    "time": "2:00 PM",
+    "date": "Mar 15, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Philadelphia 76ers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "3:30 PM",
+    "date": "Mar 16, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Brooklyn Nets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "3:30 PM",
+    "date": "Mar 18, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Indiana Pacers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Mar 20, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Minnesota Timberwolves",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "1:00 PM",
+    "date": "Mar 22, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Denver Nuggets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Mar 23, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Brooklyn Nets"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Mar 25, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Milwaukee Bucks"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Mar 27, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Dallas Mavericks"
+  },
+  {
+    "time": "2:00 PM",
+    "date": "Mar 29, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Washington Wizards"
+  },
+  {
+    "time": "7:00 PM",
+    "date": "Mar 31, 2026",
+    "isHomeGame": false,
+    "homeTeam": "LA Clippers",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Apr 2, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "New Orleans Pelicans"
+  },
+  {
+    "time": "5:00 PM",
+    "date": "Apr 6, 2026",
+    "isHomeGame": false,
+    "homeTeam": "Denver Nuggets",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "4:00 PM",
+    "date": "Apr 8, 2026",
+    "isHomeGame": false,
+    "homeTeam": "San Antonio Spurs",
+    "awayTeam": "Blazers"
+  },
+  {
+    "time": "6:00 PM",
+    "date": "Apr 10, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "LA Clippers"
+  },
+  {
+    "time": "4:30 PM",
+    "date": "Apr 12, 2026",
+    "isHomeGame": true,
+    "homeTeam": "Blazers",
+    "awayTeam": "Sacramento Kings"
+  }
+]
