@@ -1,0 +1,116 @@
+"use client"
+
+import Image from 'next/image'
+import blazersCourt from '@/app/images/blazers-court.jpg'
+import blazersLogo from '@/app/images/blazers-logo.jpg'
+
+interface TicketProps {
+  time: string
+  date: string
+  team: string
+  section: string
+  row: string
+  seat: string
+  entryInfo: string
+  onTimeChange: (value: string) => void
+  onDateChange: (value: string) => void
+  onTeamChange: (value: string) => void
+  onSectionChange: (value: string) => void
+  onRowChange: (value: string) => void
+  onSeatChange: (value: string) => void
+  onEntryInfoChange: (value: string) => void
+}
+
+export default function Ticket({
+  time,
+  date,
+  team,
+  section,
+  row,
+  seat,
+  entryInfo,
+  onTimeChange,
+  onDateChange,
+  onTeamChange,
+  onSectionChange,
+  onRowChange,
+  onSeatChange,
+  onEntryInfoChange
+}: TicketProps) {
+  return (
+    <div className="relative w-full max-w-md border-[1px] border-[#6c6c6c] p-4 flex-shrink-0">
+      <div className="flex justify-between mb-6">
+        <Image src={blazersLogo} alt="Blazers" className="w-7 h-auto aspect-[73/88] object-contain" />
+
+        <div className="flex flex-col justify-end">
+          <input
+            type="text"
+            value={time}
+            onChange={(e) => onTimeChange(e.target.value)}
+            className="w-[100px] bg-transparent text-white text-xs"
+          />
+          <input
+            type="text"
+            value={date}
+            onChange={(e) => onDateChange(e.target.value)}
+            className="w-[100px] bg-transparent text-white text-sm" 
+          />
+        </div>
+      </div>
+
+      <div className="overflow-hidden -mx-4 mb-3">
+        <Image src={blazersCourt} alt="Basketball court" className="w-full object-contain" />
+      </div>
+
+      <div className="space-y-4 mb-[8vh]">
+        <div>
+          <div className="text-xs">MODA CENTER</div>
+          <input
+            type="text"
+            value={team}
+            onChange={(e) => onTeamChange(e.target.value)}
+            className="bg-transparent text-white text-2xl w-full"
+          />
+        </div>
+        <div className="flex justify-between">
+          <div>
+            <div className="text-xs">SEC</div>
+            <input
+              type="text"
+              value={section}
+              onChange={(e) => onSectionChange(e.target.value)}
+              className="bg-transparent text-white text-2xl w-16"
+            />
+          </div>
+          <div>
+            <div className="text-xs">ROW</div>
+            <input
+              type="text"
+              value={row}
+              onChange={(e) => onRowChange(e.target.value)}
+              className="bg-transparent text-white text-2xl w-16"
+            />
+          </div>
+          <div>
+            <div className="text-xs">SEAT</div>
+            <input
+              type="text"
+              value={seat}
+              onChange={(e) => onSeatChange(e.target.value)}
+              className="bg-transparent text-white text-2xl w-16"
+            />
+          </div>
+        </div>
+        <div>
+          <div className="text-xs">ENTRY INFO</div>
+          <input
+            type="text"
+            value={entryInfo}
+            onChange={(e) => onEntryInfoChange(e.target.value)}
+            className="bg-transparent text-white text-2xl w-full"
+          />
+        </div>
+      </div>
+    </div>
+  )
+}
