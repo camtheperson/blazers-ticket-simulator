@@ -3,6 +3,7 @@
 import Image from 'next/image'
 import blazersCourt from '@/app/images/blazers-court.jpg'
 import blazersLogo from '@/app/images/blazers-logo.jpg'
+import tapToPay from '../../public/tap-to-pay.jpg'
 
 interface TicketProps {
   time: string
@@ -38,31 +39,33 @@ export default function Ticket({
   onEntryInfoChange
 }: TicketProps) {
   return (
-    <div className="relative w-full max-w-md border-[1px] border-[#6c6c6c] p-4 flex-shrink-0">
-      <div className="flex justify-between mb-6">
-        <Image src={blazersLogo} alt="Blazers" className="w-7 h-auto aspect-[73/88] object-contain" />
+    <div className="relative w-full max-w-md flex-shrink-0 border border-[#6c6c6c]">
+      
+      <div className="p-4 pt-2">
+        <div className="flex justify-between mb-6">
+          <Image src={blazersLogo} alt="Blazers" className="w-7 h-auto aspect-[73/88] object-contain" />
 
-        <div className="flex flex-col justify-end">
-          <input
-            type="text"
-            value={time}
-            onChange={(e) => onTimeChange(e.target.value)}
-            className="w-[100px] bg-transparent text-white text-xs"
-          />
-          <input
-            type="text"
-            value={date}
-            onChange={(e) => onDateChange(e.target.value)}
-            className="w-[100px] bg-transparent text-white text-sm" 
-          />
+          <div className="flex flex-col justify-end text-right">
+            <input
+              type="text"
+              value={time}
+              onChange={(e) => onTimeChange(e.target.value)}
+              className="w-[110px] bg-transparent text-white text-sm"
+            />
+            <input
+              type="text"
+              value={date}
+              onChange={(e) => onDateChange(e.target.value)}
+              className="w-[110px] bg-transparent text-white text-lg font-medium" 
+            />
+          </div>
         </div>
-      </div>
 
-      <div className="overflow-hidden -mx-4 mb-3">
-        <Image src={blazersCourt} alt="Basketball court" className="w-full object-contain" />
-      </div>
+        <div className="overflow-hidden -mx-4 mb-3">
+          <Image src={blazersCourt} alt="Basketball court" className="w-full object-contain" />
+        </div>
 
-      <div className="space-y-4 mb-[8vh]">
+        <div className="space-y-4 mb-[8vh]">
         <div>
           <div className="text-xs">MODA CENTER</div>
           <input
@@ -72,8 +75,8 @@ export default function Ticket({
             className="bg-transparent text-white text-2xl w-full"
           />
         </div>
-        <div className="flex justify-between">
-          <div>
+        <div className="flex">
+          <div className="flex-shrink-0">
             <div className="text-xs">SEC</div>
             <input
               type="text"
@@ -82,22 +85,24 @@ export default function Ticket({
               className="bg-transparent text-white text-2xl w-16"
             />
           </div>
-          <div>
-            <div className="text-xs">ROW</div>
-            <input
-              type="text"
-              value={row}
-              onChange={(e) => onRowChange(e.target.value)}
-              className="bg-transparent text-white text-2xl w-16"
-            />
+          <div className="flex-1 flex justify-center">
+            <div className="w-5">
+              <div className="text-xs">ROW</div>
+              <input
+                type="text"
+                value={row}
+                onChange={(e) => onRowChange(e.target.value)}
+                className="bg-transparent text-white text-2xl w-16"
+              />
+            </div>
           </div>
-          <div>
-            <div className="text-xs">SEAT</div>
+          <div className="flex-shrink-0">
+            <div className="text-xs text-right">SEAT</div>
             <input
               type="text"
               value={seat}
               onChange={(e) => onSeatChange(e.target.value)}
-              className="bg-transparent text-white text-2xl w-16"
+              className="bg-transparent text-white text-2xl w-16 text-right"
             />
           </div>
         </div>
@@ -109,6 +114,12 @@ export default function Ticket({
             onChange={(e) => onEntryInfoChange(e.target.value)}
             className="bg-transparent text-white text-2xl w-full"
           />
+        </div>
+        </div>
+
+        {/* Tap to pay icon at bottom right */}
+        <div className="absolute bottom-1 right-2">
+          <Image src={tapToPay} alt="Tap to pay" className="w-8 h-8 object-contain" />
         </div>
       </div>
     </div>
