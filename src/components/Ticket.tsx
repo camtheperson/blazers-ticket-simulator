@@ -56,13 +56,13 @@ export default function Ticket({
               type="text"
               value={time}
               onChange={(e) => onTimeChange(e.target.value)}
-              className="w-[110px] bg-transparent text-white text-sm"
+              className="w-[6.875rem] bg-transparent text-white text-sm"
             />
             <input
               type="text"
               value={date}
               onChange={(e) => onDateChange(e.target.value)}
-              className="w-[110px] bg-transparent text-white text-lg font-medium" 
+              className="w-[6.875rem] bg-transparent text-white text-lg font-medium"
             />
           </div>
         </div>
@@ -71,7 +71,7 @@ export default function Ticket({
           <Image src={blazersCourt} alt="Basketball court" className="w-full object-contain" />
         </div>
 
-        <div className="space-y-4 mb-[8vh]">
+        <div className="space-y-4 mb-[4.75rem]">
         <div>
           <div className="text-xs">MODA CENTER</div>
           <input
