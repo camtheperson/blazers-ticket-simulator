@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { getAssetPath } from '@/utils/basePath'
 
 interface HoldNearReaderProps {
+  /** Width in reference px (at 16px root font-size); scales with the screen */
   size?: number
   className?: string
 }
@@ -16,6 +17,8 @@ export default function HoldNearReader({ size = 60, className = '' }: HoldNearRe
         alt="Hold Near Reader"
         width={size}
         height={size}
+        // rem (not px) so the GIF shrinks with the rest of the layout
+        style={{ width: `${size / 16}rem`, height: 'auto' }}
         className="object-contain"
         unoptimized
       />

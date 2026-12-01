@@ -304,7 +304,8 @@ export default function Component() {
   }
 
   return (
-    <div className="flex flex-col h-screen bg-black text-white font-sans">
+    // min-h-dvh (not h-screen/100vh): 100vh is taller than the visible area in iOS Safari
+    <div className="flex flex-col min-h-screen min-h-dvh bg-black text-white font-sans">
       {/* Navigation Bar */}
       <div className="flex justify-between items-center p-4">
         <button className="text-white font-bold">
@@ -318,7 +319,7 @@ export default function Component() {
             aria-expanded={menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
           >
-            <MoreHorizontal size={18} />
+            <MoreHorizontal size={18} className="w-[1.125rem] h-[1.125rem]" />
           </button>
           {menuOpen && (
             <div
@@ -348,7 +349,7 @@ export default function Component() {
       <div className="flex-2 flex justify-center items-center p-4 overflow-hidden">
         <div 
           ref={containerRef}
-          className="relative w-full max-w-md touch-pan-x"
+          className="relative w-[25.5rem] max-w-full touch-pan-x"
           onTouchStart={handleTouchStart}
           onTouchMove={handleTouchMove}
           onTouchEnd={handleTouchEnd}

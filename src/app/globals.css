@@ -5,6 +5,27 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+  /*
+   * Layout scale. 1 "u" = 1px on the 440x956 reference phone (iPhone Pro Max),
+   * where the whole stack (nav + ticket + dots + hold-near-reader) is ~764px
+   * tall; 780 leaves a little slack. The root font-size below is 16u, so every
+   * rem-based Tailwind class scales with the screen: width-limited on narrow
+   * phones, height-limited on short ones (small iPhones, Safari toolbars).
+   * Capped at 1.1px so tablets/desktop don't blow the ticket up.
+   * `vh` first as a fallback for browsers without `dvh`.
+   */
+  --u: min(100vw / 440, 100vh / 780, 1.1px);
+}
+
+@supports (height: 100dvh) {
+  :root {
+    --u: min(100vw / 440, 100dvh / 780, 1.1px);
+  }
+}
+
+html {
+  font-size: calc(var(--u) * 16);
 }
 
 @media (prefers-color-scheme: dark) {
